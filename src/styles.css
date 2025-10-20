@@ -1,1 +1,8 @@
-/* You can add global styles to this file, and also import other style files */
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: linear-gradient(to right top,rgb(243, 99, 221),rgb(216, 210, 210),rgb(233, 125, 197));
+    background-repeat: no-repeat;
+    height: 100vh;
+}

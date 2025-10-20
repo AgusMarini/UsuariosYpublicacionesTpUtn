@@ -1,0 +1,7 @@
+<section>
+  @for (user of listaUsuario()!; track user.id) {
+    <app-user-card-component 
+      [user]="user" 
+      (selected)="onUserSelected($event)" />
+  }
+</section>
